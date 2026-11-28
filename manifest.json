@@ -1,0 +1,22 @@
+{
+  "app_id": "com.chuhieu.mcp",
+  "node_role": "github",
+  "version_code": 2,
+  "version_name": "1.1.0",
+  "published_at": "2026-11-28T04:59:18Z",
+  "changelog": "• Bổ sung Cập nhật Trực tiếp Kép (In-App Update): Tải & cài đặt APK mới 1 chạm ngay trong ứng dụng.\n• Cập nhật nóng Backend Python & 51 công cụ AI trong ~3 giây không cần cài lại APK, giữ nguyên 100% cấu hình & dữ liệu.\n• Tự động dò máy chủ Mac trong mạng LAN (:8320) và tự khôi phục dịch vụ chạy nền 24/7 sau khi nâng cấp APK.\n• Phát nhạc Album/Playlist liên tục (/next_pcm) và đồng bộ URL nhạc không cần Reset Wi-Fi loa.",
+  "apk": {
+    "available": true,
+    "url": "https://github.com/chuhieu173/chuhieu-mcp-releases/releases/download/v1.1.0/ChuHieu-MCP-Server-v1.1.0-arm64.apk",
+    "sha256": "95a3c7cd0bb88cbac43913610e251a8fa2cb428e90289d60de6d32f9d00ba072",
+    "size_bytes": 55630598,
+    "filename": "ChuHieu-MCP-Server-v1.1.0-arm64.apk"
+  },
+  "backend_ota": {
+    "bundle_version": "1.1.0-0aedfebc",
+    "min_apk_version_code": 1,
+    "url": "https://github.com/chuhieu173/chuhieu-mcp-releases/releases/download/v1.1.0/chuhieu-backend-ota.zip",
+    "sha256": "0aedfebc98931fb1e044f1a3026115caa33a48d7b153342950acbeeb630e4250",
+    "size_bytes": 220022
+  }
+}
