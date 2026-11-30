@@ -1,0 +1,45 @@
+{
+  "app_id": "com.chuhieu.mcp",
+  "node_role": "github",
+  "version_code": 4,
+  "version_name": "1.2.1",
+  "published_at": "2026-11-30T00:12:16Z",
+  "changelog": "• Phiên bản v1.2.1: sửa nút Studio Giọng đọc & Clone trên Desktop App (mở thẳng bằng trình duyệt mặc định thay vì bị WKWebView chặn) và mở quyền truy cập /tts-demo, /api/tts/* trực tiếp trong mạng LAN / thiết bị đã đăng nhập.\n• Tích hợp sẵn 2 lõi giọng đọc ngoại tuyến Sherpa-ONNX & VieNeu-TTS v3 Turbo (48 kHz) — hỗ trợ Clone giọng mới 3–8 giây ngay trên Desktop App (macOS .dmg & Windows).\n• Bổ sung công cụ thứ 52 (`doc_giong_tuy_chinh`), chọn giọng mặc định cho từng loa trên `/my-device` và nút tải gói giọng mẫu 1 chạm.\n• Giữ trọn Chống chạy trùng LAN, Auto-Failover giữa Android / macOS / Windows và Cập nhật nóng Backend & Tools trong 3 giây.",
+  "apk": {
+    "available": true,
+    "url": "https://github.com/chuhieu173/chuhieu-mcp-releases/releases/download/v1.2.1/ChuHieu-MCP-Server-v1.2.1-arm64.apk",
+    "sha256": "9b120e5e7065c1d56540d7f0bd67fe14e8d756a903cd4cde8e9c548602cf3d33",
+    "size_bytes": 55687942,
+    "filename": "ChuHieu-MCP-Server-v1.2.1-arm64.apk"
+  },
+  "desktop": {
+    "macos_arm64": {
+      "available": true,
+      "url": "https://github.com/chuhieu173/chuhieu-mcp-releases/releases/download/v1.2.1/ChuHieu-MCP-Server-v1.2.1-macOS-arm64.dmg",
+      "sha256": "e2249fb0562f9640f7e59ffd710892e4dfa77a17a6eb1583701dde574c868ee5",
+      "size_bytes": 152509801,
+      "filename": "ChuHieu-MCP-Server-v1.2.1-macOS-arm64.dmg"
+    },
+    "windows_x64_setup": {
+      "available": true,
+      "url": "https://github.com/chuhieu173/chuhieu-mcp-releases/releases/download/v1.2.1/ChuHieu-MCP-Server-v1.2.1-Windows-x64-Setup.exe",
+      "sha256": "7946b6084f452563e0ddb1666a6da9b8eb5cc4435a1d8d547b9b22a7b044894e",
+      "size_bytes": 133965727,
+      "filename": "ChuHieu-MCP-Server-v1.2.1-Windows-x64-Setup.exe"
+    },
+    "windows_x64_portable": {
+      "available": true,
+      "url": "https://github.com/chuhieu173/chuhieu-mcp-releases/releases/download/v1.2.1/ChuHieu-MCP-Server-v1.2.1-Windows-x64-Portable.zip",
+      "sha256": "57f5f95c16b8ca2714411d1b2c21f7f8dbeaffca3fe6a1fd0916dd86a41a8f49",
+      "size_bytes": 153799006,
+      "filename": "ChuHieu-MCP-Server-v1.2.1-Windows-x64-Portable.zip"
+    }
+  },
+  "backend_ota": {
+    "bundle_version": "1.2.1-5fd80d19",
+    "min_apk_version_code": 1,
+    "url": "https://github.com/chuhieu173/chuhieu-mcp-releases/releases/download/v1.2.1/chuhieu-backend-ota.zip",
+    "sha256": "5fd80d191a3f25eda5e56fc9f715a4efb374cbe28fde7ecc0bd707ec8be6dbc0",
+    "size_bytes": 243933
+  }
+}

@@ -1,0 +1,26 @@
+# ChuHieu MCP Server — Kho Phát Hành Chính Thức (Android • macOS • Windows)
+
+Kho lưu trữ công khai các bộ cài đặt chính thức và gói cập nhật nóng **In-App Update** cho **ChuHieu MCP Server** (`v1.2.1` • Build `4`) — biến điện thoại Android, máy Mac hoặc máy tính Windows thành trạm 51 công cụ AI tiếng Việt & máy chủ nhạc 24kHz chạy nền 24/7 cho loa thông minh XiaoZhi.
+
+## 📥 Bảng tải trực tiếp (v1.2.1)
+
+| Nền tảng | Gói cài đặt | Dung lượng | SHA-256 (rút gọn) |
+| :--- | :--- | :---: | :---: |
+| 📱 **Android 8.0+ (arm64)** | [`ChuHieu-MCP-Server-v1.2.1-arm64.apk`](https://github.com/chuhieu173/chuhieu-mcp-releases/releases/latest/download/ChuHieu-MCP-Server-v1.2.1-arm64.apk) | 53.1 MB | `9b120e5e7065c1d5…` |
+| 🍎 **macOS (Apple Silicon)** | [`ChuHieu-MCP-Server-v1.2.1-macOS-arm64.dmg`](https://github.com/chuhieu173/chuhieu-mcp-releases/releases/latest/download/ChuHieu-MCP-Server-v1.2.1-macOS-arm64.dmg) | 145.4 MB | `e2249fb0562f9640…` |
+| 🪟 **Windows 10/11 (Bộ cài chuẩn)** | [`ChuHieu-MCP-Server-v1.2.1-Windows-x64-Setup.exe`](https://github.com/chuhieu173/chuhieu-mcp-releases/releases/latest/download/ChuHieu-MCP-Server-v1.2.1-Windows-x64-Setup.exe) | 127.8 MB | `7946b6084f452563…` |
+| 🪟 **Windows 10/11 (Bản Portable)** | [`ChuHieu-MCP-Server-v1.2.1-Windows-x64-Portable.zip`](https://github.com/chuhieu173/chuhieu-mcp-releases/releases/latest/download/ChuHieu-MCP-Server-v1.2.1-Windows-x64-Portable.zip) | 146.7 MB | `57f5f95c16b8ca27…` |
+| ⚡ **Hot-Update Backend & 51 Tools** | [`chuhieu-backend-ota.zip`](https://github.com/chuhieu173/chuhieu-mcp-releases/releases/latest/download/chuhieu-backend-ota.zip) | 238 KB | `5fd80d191a3f25ed…` |
+| 📄 **Manifest Tự động Cập nhật** | [`manifest.json`](https://github.com/chuhieu173/chuhieu-mcp-releases/releases/latest/download/manifest.json) | JSON | — |
+
+## 🛡️ Chống trùng LAN & Dự phòng tự động (Auto-Failover)
+
+- Khi trong nhà vừa có **điện thoại Android** vừa có **máy Mac / Windows** cài ChuHieu MCP Server:
+  - Ứng dụng tự động quét mạng Wi-Fi nội bộ, nhận diện nếu 2 máy đang giữ trùng cùng 1 loa XiaoZhi (qua mã băm ẩn danh 10 ký tự SHA-256, tuyệt đối không lộ WSS token).
+  - Cho phép đặt máy tính ở chế độ **Chờ dự phòng tự động (`STANDBY`)**: không tranh chấp kết nối khi điện thoại đang chạy, và **tự động bật Server tiếp quản sau ~45 giây** nếu điện thoại hết pin hoặc rời khỏi nhà!
+
+## 🚀 Hướng dẫn cài đặt nhanh
+
+- **Trên macOS**: Mở file `.dmg` -> kéo **ChuHieu MCP Server** vào thư mục **Applications** -> mở ứng dụng (biểu tượng `MCP` sẽ xuất hiện trên thanh Menu Bar góc trên màn hình).
+- **Trên Windows 10/11**: Chạy file `Setup.exe` (tự động tạo biểu tượng Desktop, tùy chọn khởi động cùng Windows và mở cổng LAN `8320` trong Windows Firewall) hoặc giải nén bản `Portable.zip` để chạy ngay.
+- **Trên Android**: Tải file `.apk` -> mở ứng dụng -> chạm **BẬT SERVER** và tắt tối ưu pin 1 chạm.
