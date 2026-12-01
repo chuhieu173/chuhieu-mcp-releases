@@ -1,0 +1,45 @@
+{
+  "app_id": "com.chuhieu.mcp",
+  "node_role": "github",
+  "version_code": 5,
+  "version_name": "1.2.2",
+  "published_at": "2026-12-01T04:09:58Z",
+  "changelog": "• Bản nhẹ với 51 công cụ AI; tách TTS ngoại tuyến và clone giọng sang nhánh riêng.\n• Tìm truyện YouTube dài tới 5 giờ, giữ sửa lỗi Quản lý Loa, Hot-OTA và Auto-Failover LAN.",
+  "apk": {
+    "available": true,
+    "url": "https://github.com/chuhieu173/chuhieu-mcp-releases/releases/download/v1.2.2/ChuHieu-MCP-Server-v1.2.2-arm64.apk",
+    "sha256": "f3ce630d177a36bb694223ab7bd9a58acef4f3066e05e60b8ae8875e84836e20",
+    "size_bytes": 55630598,
+    "filename": "ChuHieu-MCP-Server-v1.2.2-arm64.apk"
+  },
+  "desktop": {
+    "macos_arm64": {
+      "available": true,
+      "url": "https://github.com/chuhieu173/chuhieu-mcp-releases/releases/download/v1.2.2/ChuHieu-MCP-Server-v1.2.2-macOS-arm64.dmg",
+      "sha256": "ce61bc1440df7bdb79e60f6e04bd6f44439ffe98f419cf34c58f03049c12392c",
+      "size_bytes": 65629457,
+      "filename": "ChuHieu-MCP-Server-v1.2.2-macOS-arm64.dmg"
+    },
+    "windows_x64_setup": {
+      "available": true,
+      "url": "https://github.com/chuhieu173/chuhieu-mcp-releases/releases/download/v1.2.2/ChuHieu-MCP-Server-v1.2.2-Windows-x64-Setup.exe",
+      "sha256": "750942ff7632950c22ce6d679dcfa7e8388c38c6be232f89e32ffda3d5e61a4a",
+      "size_bytes": 73951967,
+      "filename": "ChuHieu-MCP-Server-v1.2.2-Windows-x64-Setup.exe"
+    },
+    "windows_x64_portable": {
+      "available": true,
+      "url": "https://github.com/chuhieu173/chuhieu-mcp-releases/releases/download/v1.2.2/ChuHieu-MCP-Server-v1.2.2-Windows-x64-Portable.zip",
+      "sha256": "0df43eebab57541d0dfb3892bc822d145350ecd9a467697d562bfdf47a527df5",
+      "size_bytes": 80239869,
+      "filename": "ChuHieu-MCP-Server-v1.2.2-Windows-x64-Portable.zip"
+    }
+  },
+  "backend_ota": {
+    "bundle_version": "1.2.2-49dadb07",
+    "min_apk_version_code": 1,
+    "url": "https://github.com/chuhieu173/chuhieu-mcp-releases/releases/download/v1.2.2/chuhieu-backend-ota.zip",
+    "sha256": "49dadb0703665f318e8451330d24e69dd65f70a45bf79a14686164163e04fa38",
+    "size_bytes": 217505
+  }
+}
